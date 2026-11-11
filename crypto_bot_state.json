@@ -1,9 +1,9 @@
 {
-    "balance": 1137.6380352473695,
+    "balance": 1137.5380352473696,
     "positions": {
         "BTC-USD": "BUY",
         "ETH-USD": "BUY",
-        "SOL-USD": null,
+        "SOL-USD": "BUY",
         "BNB-USD": "BUY",
         "XRP-USD": "BUY",
         "ADA-USD": "BUY",
@@ -20,7 +20,7 @@
     "entry_prices": {
         "BTC-USD": 75196.171875,
         "ETH-USD": 2520.85009765625,
-        "SOL-USD": 0.0,
+        "SOL-USD": 82.44999694824219,
         "BNB-USD": 712.8800048828125,
         "XRP-USD": 1.5083999633789062,
         "ADA-USD": 0.23458999395370483,
