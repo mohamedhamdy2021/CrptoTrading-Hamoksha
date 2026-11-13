@@ -1,5 +1,5 @@
 {
-    "balance": 1137.5380352473696,
+    "balance": 1118.9683678488173,
     "positions": {
         "BTC-USD": "BUY",
         "ETH-USD": "BUY",
@@ -15,7 +15,7 @@
         "MATIC-USD": null,
         "NEAR-USD": "SELL",
         "UNI-USD": null,
-        "ATOM-USD": "BUY"
+        "ATOM-USD": null
     },
     "entry_prices": {
         "BTC-USD": 75196.171875,
@@ -32,7 +32,7 @@
         "MATIC-USD": 0.0,
         "NEAR-USD": 3.6530001163482666,
         "UNI-USD": 0.0,
-        "ATOM-USD": 1.7590999603271484
+        "ATOM-USD": 0.0
     },
     "history": {
         "BTC-USD": [
@@ -1671,6 +1671,16 @@
                 "P/L": -17.44,
                 "Status": "\ud83d\udd34 LOSS",
                 "Time": "2026-09-11 09:57"
+            },
+            {
+                "Type": "BUY",
+                "Entry": 1.7590999603271484,
+                "Exit": 1.4342000484466553,
+                "Gross_PnL": -18.47,
+                "Fees": 0.2,
+                "P/L": -18.57,
+                "Status": "\ud83d\udd34 LOSS",
+                "Time": "2026-11-13 00:29"
             }
         ]
     },
