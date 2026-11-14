@@ -1,5 +1,5 @@
 {
-    "balance": 1118.9683678488173,
+    "balance": 1138.4515910763346,
     "positions": {
         "BTC-USD": "BUY",
         "ETH-USD": "BUY",
@@ -10,8 +10,8 @@
         "DOGE-USD": "BUY",
         "AVAX-USD": "BUY",
         "LINK-USD": null,
-        "LTC-USD": "SELL",
-        "DOT-USD": null,
+        "LTC-USD": null,
+        "DOT-USD": "BUY",
         "MATIC-USD": null,
         "NEAR-USD": "SELL",
         "UNI-USD": null,
@@ -27,8 +27,8 @@
         "DOGE-USD": 0.07887999713420868,
         "AVAX-USD": 8.597999572753906,
         "LINK-USD": 0.0,
-        "LTC-USD": 57.643001556396484,
-        "DOT-USD": 0.0,
+        "LTC-USD": 0.0,
+        "DOT-USD": 0.7644000053405762,
         "MATIC-USD": 0.0,
         "NEAR-USD": 3.6530001163482666,
         "UNI-USD": 0.0,
@@ -1293,6 +1293,16 @@
                 "P/L": 4.52,
                 "Status": "\ud83d\udfe2 WIN",
                 "Time": "2026-10-20 22:42"
+            },
+            {
+                "Type": "SELL",
+                "Entry": 57.643001556396484,
+                "Exit": 46.297000885009766,
+                "Gross_PnL": 19.68,
+                "Fees": 0.2,
+                "P/L": 19.58,
+                "Status": "\ud83d\udfe2 WIN",
+                "Time": "2026-11-14 15:41"
             }
         ],
         "DOT-USD": [
