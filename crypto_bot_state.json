@@ -1,5 +1,5 @@
 {
-    "balance": 1138.4515910763346,
+    "balance": 1138.3515910763347,
     "positions": {
         "BTC-USD": "BUY",
         "ETH-USD": "BUY",
@@ -10,7 +10,7 @@
         "DOGE-USD": "BUY",
         "AVAX-USD": "BUY",
         "LINK-USD": null,
-        "LTC-USD": null,
+        "LTC-USD": "SELL",
         "DOT-USD": "BUY",
         "MATIC-USD": null,
         "NEAR-USD": "SELL",
@@ -27,7 +27,7 @@
         "DOGE-USD": 0.07887999713420868,
         "AVAX-USD": 8.597999572753906,
         "LINK-USD": 0.0,
-        "LTC-USD": 0.0,
+        "LTC-USD": 45.28799819946289,
         "DOT-USD": 0.7644000053405762,
         "MATIC-USD": 0.0,
         "NEAR-USD": 3.6530001163482666,
