@@ -1,12 +1,12 @@
 {
-    "balance": 1151.9212437634988,
+    "balance": 1039.4375770252814,
     "positions": {
         "BTC-USD": "BUY",
-        "ETH-USD": "BUY",
-        "SOL-USD": "BUY",
+        "ETH-USD": null,
+        "SOL-USD": null,
         "BNB-USD": "BUY",
         "XRP-USD": "BUY",
-        "ADA-USD": "BUY",
+        "ADA-USD": null,
         "DOGE-USD": "BUY",
         "AVAX-USD": "BUY",
         "LINK-USD": null,
@@ -19,11 +19,11 @@
     },
     "entry_prices": {
         "BTC-USD": 75196.171875,
-        "ETH-USD": 2520.85009765625,
-        "SOL-USD": 82.44999694824219,
+        "ETH-USD": 0.0,
+        "SOL-USD": 0.0,
         "BNB-USD": 712.8800048828125,
         "XRP-USD": 1.5083999633789062,
-        "ADA-USD": 0.23458999395370483,
+        "ADA-USD": 0.0,
         "DOGE-USD": 0.07887999713420868,
         "AVAX-USD": 8.597999572753906,
         "LINK-USD": 0.0,
@@ -247,6 +247,16 @@
                 "P/L": -4.73,
                 "Status": "\ud83d\udd34 LOSS",
                 "Time": "2026-09-07 15:59"
+            },
+            {
+                "Type": "BUY",
+                "Entry": 2520.85009765625,
+                "Exit": 1538.9300537109375,
+                "Gross_PnL": -38.95,
+                "Fees": 0.2,
+                "P/L": -39.05,
+                "Status": "\ud83d\udd34 LOSS",
+                "Time": "2026-12-24 05:44"
             }
         ],
         "SOL-USD": [
@@ -449,6 +459,16 @@
                 "P/L": -6.42,
                 "Status": "\ud83d\udd34 LOSS",
                 "Time": "2026-10-28 08:11"
+            },
+            {
+                "Type": "BUY",
+                "Entry": 82.44999694824219,
+                "Exit": 59.40999984741211,
+                "Gross_PnL": -27.94,
+                "Fees": 0.2,
+                "P/L": -28.04,
+                "Status": "\ud83d\udd34 LOSS",
+                "Time": "2026-12-24 05:44"
             }
         ],
         "BNB-USD": [
@@ -825,6 +845,16 @@
                 "P/L": -21.55,
                 "Status": "\ud83d\udd34 LOSS",
                 "Time": "2026-09-27 22:58"
+            },
+            {
+                "Type": "BUY",
+                "Entry": 0.23458999395370483,
+                "Exit": 0.12835000455379486,
+                "Gross_PnL": -45.29,
+                "Fees": 0.2,
+                "P/L": -45.39,
+                "Status": "\ud83d\udd34 LOSS",
+                "Time": "2026-12-24 05:44"
             }
         ],
         "DOGE-USD": [
