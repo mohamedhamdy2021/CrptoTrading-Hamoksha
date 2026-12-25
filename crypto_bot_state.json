@@ -1,16 +1,16 @@
 {
-    "balance": 1039.3375770252815,
+    "balance": 971.3312313307176,
     "positions": {
         "BTC-USD": "BUY",
         "ETH-USD": null,
         "SOL-USD": "SELL",
         "BNB-USD": "BUY",
-        "XRP-USD": "BUY",
-        "ADA-USD": null,
+        "XRP-USD": null,
+        "ADA-USD": "SELL",
         "DOGE-USD": "BUY",
-        "AVAX-USD": "BUY",
+        "AVAX-USD": null,
         "LINK-USD": null,
-        "LTC-USD": "BUY",
+        "LTC-USD": null,
         "DOT-USD": "BUY",
         "MATIC-USD": null,
         "NEAR-USD": "SELL",
@@ -22,12 +22,12 @@
         "ETH-USD": 0.0,
         "SOL-USD": 62.310001373291016,
         "BNB-USD": 712.8800048828125,
-        "XRP-USD": 1.5083999633789062,
-        "ADA-USD": 0.0,
+        "XRP-USD": 0.0,
+        "ADA-USD": 0.1300099939107895,
         "DOGE-USD": 0.07887999713420868,
-        "AVAX-USD": 8.597999572753906,
+        "AVAX-USD": 0.0,
         "LINK-USD": 0.0,
-        "LTC-USD": 38.63600158691406,
+        "LTC-USD": 0.0,
         "DOT-USD": 0.7644000053405762,
         "MATIC-USD": 0.0,
         "NEAR-USD": 3.6530001163482666,
@@ -743,6 +743,16 @@
                 "P/L": 13.3,
                 "Status": "\ud83d\udfe2 WIN",
                 "Time": "2026-09-26 01:53"
+            },
+            {
+                "Type": "BUY",
+                "Entry": 1.5083999633789062,
+                "Exit": 0.8202000260353088,
+                "Gross_PnL": -45.62,
+                "Fees": 0.2,
+                "P/L": -45.72,
+                "Status": "\ud83d\udd34 LOSS",
+                "Time": "2026-12-25 22:13"
             }
         ],
         "ADA-USD": [
@@ -1039,6 +1049,16 @@
                 "P/L": 11.09,
                 "Status": "\ud83d\udfe2 WIN",
                 "Time": "2026-10-08 15:39"
+            },
+            {
+                "Type": "BUY",
+                "Entry": 8.597999572753906,
+                "Exit": 5.926000118255615,
+                "Gross_PnL": -31.08,
+                "Fees": 0.2,
+                "P/L": -31.18,
+                "Status": "\ud83d\udd34 LOSS",
+                "Time": "2026-12-25 22:13"
             }
         ],
         "LINK-USD": [
@@ -1343,6 +1363,16 @@
                 "P/L": 13.67,
                 "Status": "\ud83d\udfe2 WIN",
                 "Time": "2026-12-04 08:25"
+            },
+            {
+                "Type": "BUY",
+                "Entry": 38.63600158691406,
+                "Exit": 42.150001525878906,
+                "Gross_PnL": 9.1,
+                "Fees": 0.2,
+                "P/L": 9.0,
+                "Status": "\ud83d\udfe2 WIN",
+                "Time": "2026-12-25 22:13"
             }
         ],
         "DOT-USD": [
