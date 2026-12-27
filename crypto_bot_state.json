@@ -1,14 +1,14 @@
 {
-    "balance": 971.3312313307176,
+    "balance": 937.3649886592053,
     "positions": {
-        "BTC-USD": "BUY",
+        "BTC-USD": null,
         "ETH-USD": null,
         "SOL-USD": "SELL",
         "BNB-USD": "BUY",
         "XRP-USD": null,
         "ADA-USD": "SELL",
         "DOGE-USD": "BUY",
-        "AVAX-USD": null,
+        "AVAX-USD": "SELL",
         "LINK-USD": null,
         "LTC-USD": null,
         "DOT-USD": "BUY",
@@ -18,14 +18,14 @@
         "ATOM-USD": null
     },
     "entry_prices": {
-        "BTC-USD": 75196.171875,
+        "BTC-USD": 0.0,
         "ETH-USD": 0.0,
         "SOL-USD": 62.310001373291016,
         "BNB-USD": 712.8800048828125,
         "XRP-USD": 0.0,
         "ADA-USD": 0.1300099939107895,
         "DOGE-USD": 0.07887999713420868,
-        "AVAX-USD": 0.0,
+        "AVAX-USD": 5.790999889373779,
         "LINK-USD": 0.0,
         "LTC-USD": 0.0,
         "DOT-USD": 0.7644000053405762,
@@ -155,6 +155,16 @@
                 "P/L": -0.38,
                 "Status": "\ud83d\udd34 LOSS",
                 "Time": "2026-10-13 10:59"
+            },
+            {
+                "Type": "BUY",
+                "Entry": 75196.171875,
+                "Exit": 49805.25,
+                "Gross_PnL": -33.77,
+                "Fees": 0.2,
+                "P/L": -33.87,
+                "Status": "\ud83d\udd34 LOSS",
+                "Time": "2026-12-27 09:29"
             }
         ],
         "ETH-USD": [
