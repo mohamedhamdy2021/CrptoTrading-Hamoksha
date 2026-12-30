@@ -1,5 +1,5 @@
 {
-    "balance": 937.3649886592053,
+    "balance": 896.861847816213,
     "positions": {
         "BTC-USD": null,
         "ETH-USD": null,
@@ -7,7 +7,7 @@
         "BNB-USD": "BUY",
         "XRP-USD": null,
         "ADA-USD": "SELL",
-        "DOGE-USD": "BUY",
+        "DOGE-USD": null,
         "AVAX-USD": "SELL",
         "LINK-USD": null,
         "LTC-USD": null,
@@ -24,7 +24,7 @@
         "BNB-USD": 712.8800048828125,
         "XRP-USD": 0.0,
         "ADA-USD": 0.1300099939107895,
-        "DOGE-USD": 0.07887999713420868,
+        "DOGE-USD": 0.0,
         "AVAX-USD": 5.790999889373779,
         "LINK-USD": 0.0,
         "LTC-USD": 0.0,
@@ -997,6 +997,16 @@
                 "P/L": 15.96,
                 "Status": "\ud83d\udfe2 WIN",
                 "Time": "2026-10-08 15:39"
+            },
+            {
+                "Type": "BUY",
+                "Entry": 0.07887999713420868,
+                "Exit": 0.04701000079512596,
+                "Gross_PnL": -40.4,
+                "Fees": 0.2,
+                "P/L": -40.5,
+                "Status": "\ud83d\udd34 LOSS",
+                "Time": "2026-12-30 11:42"
             }
         ],
         "AVAX-USD": [
