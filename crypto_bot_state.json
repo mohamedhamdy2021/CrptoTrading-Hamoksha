@@ -1,5 +1,5 @@
 {
-    "balance": 896.861847816213,
+    "balance": 896.7618478162129,
     "positions": {
         "BTC-USD": null,
         "ETH-USD": null,
@@ -7,7 +7,7 @@
         "BNB-USD": "BUY",
         "XRP-USD": null,
         "ADA-USD": "SELL",
-        "DOGE-USD": null,
+        "DOGE-USD": "SELL",
         "AVAX-USD": "SELL",
         "LINK-USD": null,
         "LTC-USD": null,
@@ -24,7 +24,7 @@
         "BNB-USD": 712.8800048828125,
         "XRP-USD": 0.0,
         "ADA-USD": 0.1300099939107895,
-        "DOGE-USD": 0.0,
+        "DOGE-USD": 0.046470001339912415,
         "AVAX-USD": 5.790999889373779,
         "LINK-USD": 0.0,
         "LTC-USD": 0.0,
